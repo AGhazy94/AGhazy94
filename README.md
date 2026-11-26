@@ -1,6 +1,6 @@
 # Hi, I'm Ahmed 👋
 
-I'm a freelance product engineer. I take over web apps that are stuck and ship the next release: an AI-built prototype that breaks once real customers use it, an app whose developer left, or a product the team can't keep up with. I also build MVPs and AI features. TypeScript front to back.
+I'm a freelance product engineer, full-stack and AI developer. I take over web apps that are stuck and ship the next release: an AI-built prototype that breaks once real customers use it, an app whose developer left, or a product the team can't keep up with. I also build MVPs and AI features. TypeScript front to back.
 
 Before going freelance I led the frontend architecture at [Smart Bricks](https://smart-bricks.com), an AI platform for real-estate investing, and spent almost three years at [caisy](https://caisy.io), a headless CMS. Through caisy I also built the chat interface and background AI tasks behind [ScriptBee](https://www.scriptbee.ai/), an AI marketing platform.
 

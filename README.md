@@ -2,7 +2,7 @@
 
 I'm a freelance product engineer, full-stack developer and AI engineer. I take over web apps that are stuck and ship the next release: an AI-built prototype that breaks once real customers use it, an app whose developer left, or a product the team can't keep up with. I also build MVPs, AI agents, RAG and AI workflows, in TypeScript and Python.
 
-Before going freelance I led the frontend architecture at [Smart Bricks](https://smart-bricks.com), an AI platform for real-estate investing, and spent almost three years at [caisy](https://caisy.io), a headless CMS. Through caisy I also built the chat interface and background AI tasks behind [ScriptBee](https://www.scriptbee.ai/), an AI marketing platform.
+I lead the frontend architecture at [Smart Bricks](https://smart-bricks.com), an AI platform for real-estate investing. Before that I spent almost three years at [caisy](https://caisy.io), a headless CMS. Through caisy I also built the chat interface and background AI tasks behind [ScriptBee](https://www.scriptbee.ai/), an AI marketing platform.
 
 Arabic is my first language, so I also build Arabic and right-to-left apps.
 
